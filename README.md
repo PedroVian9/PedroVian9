@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Pedro Viana</h1>
-<h3 align="center">A Junior Backend .NET C# Developer</h3>
+<h3 align="center">Mid-Level Developer</h3>
 
 
 <div align="center">
